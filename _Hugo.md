@@ -1,0 +1,1 @@
+Hugo est un outil pour créer un site rapidement, accessible à cette adresse https://gohugo.io/
